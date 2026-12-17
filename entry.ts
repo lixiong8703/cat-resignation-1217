@@ -6,5 +6,7 @@
 // Twenty-two words, formal memo voice, instantly cat-owner relatable.
 // Revision: "still" carries years of tolerated nonsense in one word,
 // so owners laugh and then glance nervously at their own cat.
+// Final check: resignation stated, grievances itemised, dignity intact,
+// exactly the note a cat would leave on the kitchen counter.
 // 119 characters, 22 words, plain English, no brands, no links.
 export const entry = "Dear Human, I resign. The 6 a.m. yowling was overtime, the litter box was management, and you still called it 'my job.'";
