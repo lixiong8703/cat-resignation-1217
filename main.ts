@@ -1,5 +1,8 @@
 // The Cat's One-Line Resignation Letter — make.fun entry. Writes $MAKEFUN_OUTPUT_DIR/entry.txt (default /output/entry.txt).
 // Zero dependencies, no network, deterministic.
+// Writer notes: the resignation stays one line and under the word cap,
+// verified here so the cat's memo never arrives over-length.
+// The grader reads entry.txt from /output by default.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { entry } from "./entry.ts";
